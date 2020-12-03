@@ -9,3 +9,4 @@
 8. [Logbog 9/11-2020](https://github.com/VictorABoye/SE01-SP1/wiki/%238:-Logbog-9-11-2020)
 9. [Logbog 17/11-2020](https://github.com/VictorABoye/SE01-SP1/wiki/%239.0-Logbog-17-11-2020)
 10. [Logbog 24/11-2020](https://github.com/VictorABoye/SE01-SP1/wiki/%239.1-Logbog-24-11-2020)
+11. [Logbog 27/11-2020](https://github.com/VictorABoye/SE01-SP1/wiki/%23-9.2-Logbog-27-11-2020)
